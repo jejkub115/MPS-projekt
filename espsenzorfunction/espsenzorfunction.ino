@@ -1,7 +1,7 @@
 #include <Wifi.h>
 const char port = ""
 const char serverip = ""
-conts char ssid = ""
+const char ssid = ""
 const char password = ""
 int senzor = 0;
 void setup() {
